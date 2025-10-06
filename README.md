@@ -1,0 +1,2 @@
+# School
+o'quvchilar
