@@ -1,0 +1,22 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <title>Fanlarni tanlang</title>
+  <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body class="body">
+  <h1 class="title">FANNI TANLANG</h1>
+  <div class="subjects">
+      {% for book in kitob %}
+    <a href="{% url 'tests'%}" class="link_fan">
+        <div class="subject">
+            <img src="/media/{{book.rasmi}}" alt="Matematika" class="subject-img">
+            <p class="subject-name">{{book.nomi}}</p>
+        </div>
+    </a>
+      {% endfor %}
+  </div>
+</body>
+</html>

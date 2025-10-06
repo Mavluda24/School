@@ -1,0 +1,83 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="utf-8">
+    <title>Test Natijasi</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f0f2f5;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+        }
+
+        h1 {
+            margin-bottom: 20px;
+            color: #333;
+        }
+
+        .natija {
+            background-color: #ffffff;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            text-align: center;
+            width: 450px;
+            height: 200px;
+        }
+
+        .natija p {
+            margin: 8px 0;
+            font-size: 20px;
+            margin-bottom: 30px;
+        }
+
+        .natija strong {
+            font-size: 30px;
+        }
+
+        .yaxshi { color: #28a745; font-weight: bold; }
+        .qoniqarli { color: #ff9800; font-weight: bold; }
+        .yomon { color: #f44336; font-weight: bold; }
+
+        a {
+            margin-top: 20px;
+            display: inline-block;
+            text-decoration: none;
+            background-color: #007bff;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+
+        a:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+    <h1>Test Natijasi</h1>
+
+    <div class="natija">
+        <h2>Sizning natijangiz:</h2>
+        <p><strong>{{ foiz|floatformat:1 }}%</strong></p>
+
+        {% if foiz >= 80 %}
+            <p class="yaxshi">Ajoyib natija! 🎉</p>
+        {% elif foiz >= 60 %}
+            <p class="qoniqarli">Yaxshi natija! 👍</p>
+        {% else %}
+            <p class="yomon">Qaytadan urinib ko'ring! 💪</p>
+        {% endif %}
+    </div>
+
+    <a href="/test/">Yana test ishlash</a>
+</body>
+</html>

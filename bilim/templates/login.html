@@ -1,0 +1,24 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kirish</title>
+    <link rel="stylesheet" href="{% static 'css/style.css'%}">
+</head>
+<body class="login">
+
+    <div class="container_login">
+        <h2>Kirish</h2>
+        <form action="{% url 'clas' %}" method="get">
+            <input type="text" name="username" placeholder="Login" required>
+            <input type="password" name="password" placeholder="Parol" required>
+            <div class="button_login">
+                <a href="{% url 'clas' %}"><button type="submit" >Kirish</button></a>
+            </div>
+        </form>
+    </div>
+
+</body>
+</html>

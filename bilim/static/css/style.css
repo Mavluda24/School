@@ -1,0 +1,435 @@
+ /*index.html uchun*/
+ body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+      background-color: #1e88e5; /* fon rangi */
+      color: white;
+      text-align: center;
+    }
+
+    h1 {
+      margin-top: 150px;
+      font-size: 60px;
+      font-weight: bold;
+    }
+
+    h3 {
+      font-size: 30px;
+      margin: 30px 0;
+    }
+
+    /* Tugma uslubi */
+    .btn {
+      display: inline-block;
+      background: #007bff;
+      color: #fff;
+      padding: 12px 25px;
+      margin: 10px;
+      border: 3px solid #007bff;
+      border-radius: 10px;
+      font-size: 20px;
+      font-weight: bold;
+      text-decoration: none;
+      transition: all 0.3s ease;
+      border-color: #fff;
+      cursor: pointer;
+      min-width: 150px;
+    }
+
+    .btn:hover {
+      background: #fff;
+      color:#003366;
+      transform: scale(1.05);
+    }
+    /*--index.html uchun--*/
+    /*login.html uchun*/
+    .login {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #2196f3, #1976d2);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+/* Login konteyner */
+.container_login {
+  background: #fff;
+  padding: 20px 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+  width: 500px;
+  text-align: center;
+  height: 350px;
+}
+
+.container_login h2 {
+  margin-bottom: 30px;
+  color: #1976d2;
+  font-size: 30px;
+}
+
+/* Inputlar */
+.container_login input[type="text"],
+.container_login input[type="password"] {
+  width: 100%;
+  padding: 12px 15px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 18px;
+  box-sizing: border-box;
+  transition: border 0.3s ease;
+}
+
+.container_login input:focus {
+  border-color: #1976d2;
+  outline: none;
+}
+
+/* Kirish tugmasi */
+.button_login button {
+  width: 100%;
+  padding: 12px;
+  background: #1976d2;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  margin-top: 20px;
+}
+
+.button_login button:hover,.b-t-n:hover {
+  background: #0d47a1;
+}
+
+/* Link bo‘limi */
+.link {
+  margin-top: 18px;
+}
+
+.link p {
+  font-size: 20px;
+  color: #333;
+}
+
+.link a {
+  color: #1976d2;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.link a:hover {
+  text-decoration: underline;
+}
+/*--login.html uchun--*/
+
+/*regisration.html uchun*/
+    .registration{
+      font-family: Arial, sans-serif;
+      background: #1976d2;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .form-container {
+      background: #fff;
+      padding: 25px 30px;
+      border-radius: 10px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      width: 400px;
+    }
+
+    .form-group {
+      margin-bottom: 18px;
+    }
+
+    .form-group label {
+      display: block;
+      font-weight: bold;
+      margin-bottom: 8px;
+      font-size: 18px;
+      color: #000;
+    }
+
+    .form-group input {
+      width: 100%;
+      padding: 12px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 14px;
+      box-sizing: border-box;
+      transition: all 0.3s ease;
+    }
+
+    .form-group input:focus {
+      border-color: #1976d2;
+      outline: none;
+      box-shadow: 0 0 5px rgba(25,118,210,0.5);
+    }
+
+    /* Telefon raqam maxsus */
+    .phone-input {
+      display: flex;
+      align-items: center;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      padding-left: 5px;
+      background: #fff;
+    }
+
+    .phone-input span {
+      margin-right: 8px;
+      font-weight: bold;
+      color: #1976d2;
+    }
+
+    .phone-input input {
+      border: none;
+      outline: none;
+      flex: 1;
+      font-size: 14px;
+    }
+
+    /* Tugma */
+    .b-t-n {
+      width: 100%;
+      padding: 14px;
+      font-size: 16px;
+      font-weight: bold;
+      border-radius: 8px;
+      border: none;
+      cursor: pointer;
+      background: #1976d2;
+      color: #fff;
+      margin-top: 15px;
+    }
+    /*--registration.html uchun--*/
+
+    /*kod.html uchun*/
+    .kod {
+      font-family: Arial, sans-serif;
+      background-color: #1976d2;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .card {
+      background: #fff;
+      padding: 30px 25px;
+      border-radius: 10px;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+      width: 320px;
+      text-align: center;
+    }
+
+    h2 {
+      margin-bottom: 20px;
+      color: #1976d2;
+      font-size: 22px;
+    }
+
+    input {
+      width: 100%;
+      padding: 14px;
+      margin-top: 10px;
+      font-size: 20px;
+      text-align: center;
+      border: 2px solid #000;
+      border-radius: 6px;
+      letter-spacing: 6px; /* kod uchun bo‘shliq */
+      box-sizing: border-box;
+    }
+
+    .button_kod {
+      margin-top: 20px;
+      width: 100%;
+      padding: 12px;
+      background-color: #1976d2;
+      color: #fff;
+      border: none;
+      border-radius: 6px;
+      font-weight: bold;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background 0.2s ease;
+    }
+
+    .button_kod:hover {
+      background-color: #145ba0;
+    }
+    /*--kod.html uchun--*/
+
+/*science.html uchun*/
+.body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background: #f4f6f8;
+  margin: 0;
+  padding: 0;
+}
+
+.title {
+  margin-bottom: 30px;
+  font-size: 30px;
+  color: #1976d2;
+}
+
+.link_fan{
+    text-decoration: none;
+}
+
+.subjects {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 ta ustun */
+  gap: 35px;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.subject {
+  background: #fff;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: transform 0.2s;
+  cursor: pointer;
+}
+
+.subject:hover {
+  transform: scale(1.05);
+}
+
+.subject-img {
+  width: 70px;
+  height: 70px;
+  margin-top: 10px;
+}
+
+.subject-name {
+  margin-top: 20px;
+  font-size: 20px;
+  font-weight: bold;
+  color: #333;
+}
+/*--science.html uchun--*/
+/*test.html uchun*/
+        .quiz{
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 100px;
+            background-color: #fff;
+            color: #000;
+            }
+        .button_quiz {
+            display: inline-block;
+            padding: 12px 24px;
+            margin: 20px;
+            font-size: 20px;
+            color: #fff;
+            background-color: #007bff;
+            text-decoration: none;
+            border-radius: 5px;
+            min-width: 150px;
+            }
+        .button_quiz:hover{
+            background-color: #fff;
+            color: #1976d2;
+            border: 2px solid #1976d2;
+        }
+
+/*--test.html uchun--*/
+/*class.html uchun*/
+.class {
+  font-family: Arial, sans-serif;
+  background: #f5f6fa;
+  margin: 0;
+  padding: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Oynacha */
+.container_class {
+  background: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  max-width: 800px;
+  width: 100%;
+  text-align: center;
+}
+.form-box {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* 6 ustunli grid */
+  gap: 15px;
+  margin-bottom: 20px;
+}
+/* Sarlavha */
+.title_class {
+  font-size: 30px;
+  margin-bottom: 20px;
+  color: #333;
+  margin-top: 0;
+}
+
+/* Radio variantlar */
+.option {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 10px auto;
+  width: 90px;        /* eni */
+  height: 90px;       /* bo‘yi */
+  border-radius: 50%;  /* dumaloq shakl qilish */
+  background: #d3de58;
+  cursor: pointer;
+  transition: all 0.3s;
+  font-size: 18px;
+  font-weight: bold;
+  color: #191010;
+  position: relative;
+}
+
+.option:hover {
+  background: #ce9999;
+  text-decoration: none;
+}
+
+.option input {
+  margin-right: 10px;
+  display: none;
+}
+.option span {
+  color: #000;
+  text-decoration: none;
+}
+.decorate{
+  text-decoration: none;
+}
+.option span:hover{
+  color:#1976d2;
+}
+.option input:checked + span::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background: #4a90e2;
+  z-index: -1;
+}
+
+
+/*--class.html uchun--*/

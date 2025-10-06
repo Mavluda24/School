@@ -1,0 +1,20 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <title>Testni boshlash</title>
+    <link rel="stylesheet" href="{% static 'css/style.css'%}">
+</head>
+<body class="quiz">
+
+    <h1>Testga tayyormisiz?</h1>
+
+    <!-- Testni boshlash tugmasi -->
+    <a href="{% url 'quiz'%}" class="button_quiz">Testni boshlash</a>
+
+    <!-- Ortga qaytish tugmasi -->
+    <a href="{% url 'fan' %}" class="button_quiz ">Ortga qaytish</a>
+
+</body>
+</html>
